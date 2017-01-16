@@ -5,7 +5,7 @@ Continuum pipeline definitions are declarative in nature providing a configurati
 Meet PipelineBuilder.
 
 Consider the example where a pipeline conditionally sets the status of a work item in your favorite ALM tool. The pipeline may look something like this:
-
+```
 {
     name: "pipeline as code",
     description: "description",
@@ -59,9 +59,9 @@ Consider the example where a pipeline conditionally sets the status of a work it
         }
     ]
 }
-
+```
 This pipeline expressed conditional logic in a declarative way, which is very different from what we would see in most programming languages. The aid of a graphical user interface may have helped us reason about some of the details of this pipeline, However some may want to express this same pipeline with code. Let's do it!
-
+```
 import { create_stage, create_phase, create_pipeline, plugins } from './../src/pipeline';
 const { utility, v1 } = plugins;
 
@@ -75,3 +75,4 @@ const pipeline = create_pipeline('pipeline as code', 'description', [
         ])
     ])
 ]);
+```
