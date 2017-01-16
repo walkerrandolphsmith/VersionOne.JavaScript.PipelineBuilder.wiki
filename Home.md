@@ -1,3 +1,12 @@
+This wiki will empower continuum pipeline developers to use pipeline builder to construct pipeline definitions.
+Continuum pipeline are composed of Plugins. Pipeline builder exposes those plugins to the developer to create steps in a pipeline. Each plugin's API is defined in this wiki as a page.
+Plugins have one or more methods available. Every method accepts the same last three arguments, `when`, `additional_args`, and `description`. Optional arguments will be denoted with _italics_.
+
+* `when` - Specify if a step will run "always", "conditionally", or "never"
+* `additional_args` - An object that contains additional arguments that will not override the first n parameters to the step
+* `description` - Human readable name of the step
+
+
 Use this JavaScript library to build Continuum Pipeline Definitions with code!
 
 Continuum pipeline definitions are declarative in nature providing a configuration as code approach. Some people prefer their imperative programming languages and want to write code over configuration.
