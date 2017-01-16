@@ -61,7 +61,7 @@ Consider the example where a pipeline conditionally sets the status of a work it
 }
 ```
 This pipeline expressed conditional logic in a declarative way, which is very different from what we would see in most programming languages. The aid of a graphical user interface may have helped us reason about some of the details of this pipeline, However some may want to express this same pipeline with code. Let's do it!
-```
+```js
 import { create_stage, create_phase, create_pipeline, plugins } from './../src/pipeline';
 const { utility, v1 } = plugins;
 
